@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/springSecurityPracticalDemo.iml" filepath="$PROJECT_DIR$/.idea/springSecurityPracticalDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/springSecurityPracticalDemo/springSecurityPracticalDemo.iml" filepath="$PROJECT_DIR$/springSecurityPracticalDemo/springSecurityPracticalDemo.iml" />
     </modules>
   </component>
 </project>
